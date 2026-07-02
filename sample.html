@@ -1,0 +1,2707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thalapathi Catering | Premium Wedding &amp; Event Catering</title>
+    <meta name="description"
+        content="Thalapathi Catering — ultra-premium wedding, corporate and event catering. Serving Happiness in Every Celebration. South Indian, North Indian, Chinese, live counters and more.">
+    <meta name="keywords"
+        content="catering, wedding catering, corporate catering, South Indian catering, Chennai caterers, event catering, Thalapathi Catering">
+    <meta property="og:title" content="Thalapathi Catering | Serving Happiness in Every Celebration">
+    <meta property="og:description"
+        content="Ultra-premium catering services for weddings, corporate events and special occasions.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* ============ DESIGN TOKENS ============ */
+        :root {
+            --black: #050505;
+            --black-2: #0a0a0a;
+            --black-3: #111111;
+            --black-4: #181818;
+            --black-5: #1f1f1f;
+            --gold: #D4AF37;
+            --gold-bright: #F5D060;
+            --gold-deep: #A8860A;
+            --gold-subtle: rgba(212, 175, 55, 0.08);
+            --gold-border: rgba(212, 175, 55, 0.25);
+            --gold-border-strong: rgba(212, 175, 55, 0.55);
+            --white: #FFFFFF;
+            --white-90: rgba(255, 255, 255, 0.9);
+            --white-70: rgba(255, 255, 255, 0.7);
+            --white-40: rgba(255, 255, 255, 0.4);
+            --white-15: rgba(255, 255, 255, 0.15);
+            --white-08: rgba(255, 255, 255, 0.08);
+            --text: #FFFFFF;
+            --text-muted: #D1C6B4;
+            --text-dim: #A4957D;
+
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+
+            --grad-gold: linear-gradient(135deg, #F5D060 0%, #D4AF37 50%, #A8860A 100%);
+            --grad-gold-text: linear-gradient(135deg, #F5D060, #D4AF37);
+            --grad-black: linear-gradient(180deg, #050505 0%, #0a0a0a 100%);
+            --grad-card: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+
+            --shadow-gold: 0 0 40px rgba(212, 175, 55, 0.2);
+            --shadow-gold-strong: 0 0 60px rgba(212, 175, 55, 0.35);
+            --shadow-card: 0 20px 60px rgba(0, 0, 0, 0.8);
+            --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.5);
+
+            --radius-sm: 4px;
+            --radius: 12px;
+            --radius-lg: 20px;
+            --radius-xl: 32px;
+
+            --transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* ============ RESET ============ */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--black);
+            color: var(--text);
+            line-height: 1.65;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1200px, 92%);
+            margin-inline: auto;
+        }
+
+        /* ============ TYPOGRAPHY ============ */
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: var(--font-display);
+            letter-spacing: -0.01em;
+        }
+
+        .gold-text {
+            background: var(--grad-gold-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-family: var(--font-body);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1.2rem;
+        }
+
+        .eyebrow::before,
+        .eyebrow::after {
+            content: '';
+            width: 24px;
+            height: 1px;
+            background: var(--gold);
+            opacity: 0.6;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+
+        .section-title em {
+            font-style: italic;
+            background: var(--grad-gold-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .section-sub {
+            color: var(--text-muted);
+            max-width: 580px;
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+        }
+
+        section {
+            padding: 7rem 0;
+            position: relative;
+        }
+
+        /* ============ BUTTONS ============ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            padding: 1rem 2.2rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+        }
+
+        .btn-gold {
+            background: var(--grad-gold);
+            color: #0a0600;
+            box-shadow: 0 8px 30px rgba(212, 175, 55, 0.35);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 16px 50px rgba(212, 175, 55, 0.5);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--gold-border-strong);
+            color: var(--gold);
+        }
+
+        .btn-outline:hover {
+            background: var(--gold-subtle);
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .btn-ghost {
+            border: 1px solid var(--white-15);
+            color: var(--white-70);
+        }
+
+        .btn-ghost:hover {
+            border-color: var(--white-40);
+            background: var(--white-08);
+            color: var(--white);
+        }
+
+        /* ============ DIVIDER ============ */
+        .luxury-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 2rem 0;
+        }
+
+        .luxury-divider::before,
+        .luxury-divider::after {
+            content: '';
+            flex: 1;
+            max-width: 200px;
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold-border-strong), transparent);
+        }
+
+        .luxury-divider .diamond {
+            width: 8px;
+            height: 8px;
+            background: var(--gold);
+            transform: rotate(45deg);
+        }
+
+        .luxury-divider .dot-sm {
+            width: 4px;
+            height: 4px;
+            background: var(--gold);
+            border-radius: 50%;
+            opacity: 0.5;
+        }
+
+        /* ============ NAV ============ */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            background: rgba(5, 5, 5, 0.96);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-bottom: 1px solid var(--gold-border);
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.8);
+        }
+
+        .nav-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.2rem 0;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .brand-logo {
+            width: 48px;
+            height: 48px;
+        }
+
+        .brand-text b {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 700;
+            background: var(--grad-gold-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            line-height: 1.1;
+        }
+
+        .brand-text small {
+            font-size: 0.58rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--text-dim);
+        }
+
+        nav.links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav.links a {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+            position: relative;
+            padding: 0.3rem 0;
+            transition: color 0.3s;
+        }
+
+        nav.links a::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -2px;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: all 0.3s;
+            transform: translateX(-50%);
+        }
+
+        nav.links a:hover {
+            color: var(--gold-bright);
+        }
+
+        nav.links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            padding: 0.4rem;
+        }
+
+        .menu-toggle span {
+            width: 24px;
+            height: 1.5px;
+            background: var(--gold);
+            display: block;
+            transition: var(--transition);
+        }
+
+        /* ============ HERO ============ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: var(--black);
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: -5%;
+            background-image: url('hero_bg.png');
+            background-size: cover;
+            background-position: center;
+            animation: kenBurns 25s ease-in-out infinite alternate;
+            z-index: 0;
+        }
+
+        @keyframes kenBurns {
+            0% {
+                transform: scale(1);
+            }
+
+            100% {
+                transform: scale(1.1) translate(-1%, -1%);
+            }
+        }
+
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(5, 5, 5, 0.7) 0%, rgba(5, 5, 5, 0.95) 100%);
+            z-index: 1;
+        }
+
+        .hero-bg .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(100px);
+            animation: orbFloat 8s ease-in-out infinite;
+            z-index: 2;
+        }
+
+        .orb-1 {
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.12) 0%, transparent 70%);
+            top: -150px;
+            right: -100px;
+            animation-delay: 0s;
+        }
+
+        .orb-2 {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, transparent 70%);
+            bottom: -100px;
+            left: -80px;
+            animation-delay: 3s;
+        }
+
+        .orb-3 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(245, 208, 96, 0.06) 0%, transparent 70%);
+            top: 50%;
+            left: 40%;
+            animation-delay: 5s;
+        }
+
+        @keyframes orbFloat {
+
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+
+            50% {
+                transform: translateY(-30px) scale(1.05);
+            }
+        }
+
+        .hero-bg .grid-lines {
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+            background-size: 80px 80px;
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding-top: 6rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            width: 100%;
+        }
+
+        .hero-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 800px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 100px;
+            padding: 0.5rem 1.2rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--white-70);
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: slideUp 0.8s ease 0.3s forwards;
+        }
+
+        .hero-badge::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .hero h1 {
+            font-family: var(--font-body);
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            color: var(--white);
+            margin-bottom: 1.2rem;
+            opacity: 0;
+            animation: slideUp 0.9s ease 0.5s forwards;
+        }
+
+        .hero h1 .line-gold {
+            display: inline-block;
+            color: var(--gold-bright);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        .hero-tagline {
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 1rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: slideUp 0.9s ease 0.7s forwards;
+        }
+
+        .hero p.lead {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            opacity: 0;
+            animation: slideUp 0.9s ease 0.9s forwards;
+        }
+
+        .hero-ctas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 4rem;
+            opacity: 0;
+            animation: slideUp 0.9s ease 1.1s forwards;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Minimal Stats Row */
+        .hero-stats-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 4rem;
+            opacity: 0;
+            animation: slideUp 1s ease 1.3s forwards;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 3rem;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item .num {
+            font-family: var(--font-body);
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--white);
+            line-height: 1.1;
+        }
+
+        .stat-item .label {
+            font-size: 0.75rem;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-top: 0.5rem;
+        }
+
+        /* Scroll indicator */
+        .hero-scroll {
+            position: absolute;
+            bottom: 2.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.6rem;
+            z-index: 2;
+            opacity: 0;
+            animation: fadeIn 1s ease 2s forwards;
+        }
+
+        .hero-scroll span {
+            font-size: 0.62rem;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--text-dim);
+        }
+
+        .scroll-line {
+            width: 1px;
+            height: 40px;
+            background: linear-gradient(var(--gold), transparent);
+            animation: scrollAnim 2s ease-in-out infinite;
+        }
+
+        @keyframes scrollAnim {
+            0% {
+                transform: scaleY(0);
+                transform-origin: top;
+            }
+
+            45% {
+                transform: scaleY(1);
+                transform-origin: top;
+            }
+
+            55% {
+                transform: scaleY(1);
+                transform-origin: bottom;
+            }
+
+            100% {
+                transform: scaleY(0);
+                transform-origin: bottom;
+            }
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* ============ REVEAL ============ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(36px);
+            transition: opacity 0.85s ease, transform 0.85s ease;
+        }
+
+        .reveal.in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============ ABOUT ============ */
+        .section-dark {
+            background: var(--black-2);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-visual-wrap {
+            position: relative;
+        }
+
+        .about-img-frame {
+            aspect-ratio: 3/4;
+            border-radius: var(--radius-lg);
+            background: linear-gradient(135deg, #1a1200 0%, #2a1e00 50%, #1a1200 100%);
+            border: 1px solid var(--gold-border);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-img-frame .inner-border {
+            position: absolute;
+            inset: 12px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: calc(var(--radius-lg) - 8px);
+            pointer-events: none;
+        }
+
+        .about-img-frame .glow {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.12), transparent 70%);
+        }
+
+        .about-img-frame .emblem-wrap {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .about-badge {
+            position: absolute;
+            bottom: -1.5rem;
+            right: -1.5rem;
+            background: var(--grad-gold);
+            border-radius: var(--radius);
+            padding: 1.2rem 1.5rem;
+            text-align: center;
+            box-shadow: var(--shadow-gold-strong);
+            z-index: 2;
+        }
+
+        .about-badge .b-num {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 900;
+            color: #0a0600;
+            line-height: 1;
+        }
+
+        .about-badge .b-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            color: #3a2800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .about-body {
+            color: var(--text-muted);
+            line-height: 1.9;
+            margin-bottom: 1.5rem;
+            font-size: 0.98rem;
+        }
+
+        .mission-quote {
+            border-left: 3px solid var(--gold);
+            padding: 1.4rem 1.8rem;
+            background: rgba(212, 175, 55, 0.05);
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin: 2rem 0;
+        }
+
+        .mission-quote p {
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: 1.15rem;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .feature-item .check {
+            width: 20px;
+            height: 20px;
+            background: var(--grad-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 0.6rem;
+            color: #0a0600;
+        }
+
+        /* ============ SERVICES ============ */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius);
+            padding: 2rem 1.6rem;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--grad-gold);
+            transform: scaleX(0);
+            transition: transform 0.35s ease;
+        }
+
+        .service-card:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.05);
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-gold), var(--shadow-card);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card .s-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: var(--radius-sm);
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--gold-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.3rem;
+            color: var(--gold);
+            transition: var(--transition);
+        }
+
+        .service-card:hover .s-icon {
+            background: var(--grad-gold);
+            color: #0a0600;
+            border-color: transparent;
+        }
+
+        .service-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 0.6rem;
+        }
+
+        .service-card p {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            line-height: 1.7;
+        }
+
+        /* ============ MENU ============ */
+        .menu-tabs {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+            margin-bottom: 3rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold-border);
+            border-radius: 100px;
+            padding: 0.4rem;
+            width: 100%;
+            max-width: fit-content;
+        }
+
+        .menu-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .menu-tab {
+            padding: 0.6rem 1.4rem;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--text-dim);
+            letter-spacing: 0.04em;
+            transition: var(--transition);
+        }
+
+        .menu-tab.active,
+        .menu-tab:hover {
+            background: var(--grad-gold);
+            color: #0a0600;
+            font-weight: 600;
+        }
+
+        .menu-panel {
+            display: none;
+        }
+
+        .menu-panel.active {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1px;
+            background: var(--gold-border);
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1.2rem;
+            padding: 1.4rem 1.6rem;
+            background: var(--black-2);
+            transition: background 0.3s;
+        }
+
+        .menu-item:hover {
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        .menu-item h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--white);
+            margin-bottom: 0.25rem;
+        }
+
+        .menu-item p {
+            font-size: 0.8rem;
+            color: var(--text-dim);
+            line-height: 1.5;
+        }
+
+        .menu-tag {
+            font-size: 0.6rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.25rem 0.7rem;
+            border-radius: 100px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .tag-veg {
+            background: rgba(74, 222, 128, 0.1);
+            color: #4ade80;
+            border: 1px solid rgba(74, 222, 128, 0.25);
+        }
+
+        .tag-nonveg {
+            background: rgba(248, 113, 113, 0.1);
+            color: #f87171;
+            border: 1px solid rgba(248, 113, 113, 0.25);
+        }
+
+        .tag-live {
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            border: 1px solid var(--gold-border);
+        }
+
+        .tag-sweet {
+            background: rgba(192, 132, 252, 0.1);
+            color: #c084fc;
+            border: 1px solid rgba(192, 132, 252, 0.25);
+        }
+
+        .tag-hot {
+            background: rgba(251, 146, 60, 0.1);
+            color: #fb923c;
+            border: 1px solid rgba(251, 146, 60, 0.25);
+        }
+
+        .tag-cold {
+            background: rgba(96, 165, 250, 0.1);
+            color: #60a5fa;
+            border: 1px solid rgba(96, 165, 250, 0.25);
+        }
+
+        /* ============ GALLERY ============ */
+        .gallery-grid {
+            columns: 4 200px;
+            column-gap: 1rem;
+        }
+
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 1rem;
+            border-radius: var(--radius);
+            overflow: hidden;
+            position: relative;
+            border: 1px solid var(--gold-border);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+            transform: scale(1.02);
+        }
+
+        .gallery-item .ph {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: 1rem;
+            text-align: center;
+            padding: 1.6rem;
+            position: relative;
+        }
+
+        .gallery-item .ph::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.35);
+        }
+
+        .gallery-item .ph>* {
+            position: relative;
+            z-index: 1;
+        }
+
+        .gallery-item .ph span {
+            font-size: 0.62rem;
+            font-family: var(--font-body);
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--gold);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .gallery-overlay svg {
+            opacity: 0;
+            transform: scale(0.5);
+            transition: all 0.3s;
+            color: var(--gold);
+        }
+
+        .gallery-item:hover .gallery-overlay svg {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* ============ TESTIMONIALS ============ */
+        .testi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .testi-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius-lg);
+            padding: 2.2rem;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .testi-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+            transform: translateY(-5px);
+        }
+
+        .testi-card::before {
+            content: '"';
+            position: absolute;
+            top: -0.5rem;
+            right: 1.5rem;
+            font-family: var(--font-display);
+            font-size: 8rem;
+            color: rgba(212, 175, 55, 0.07);
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .stars {
+            display: flex;
+            gap: 3px;
+            margin-bottom: 1.2rem;
+        }
+
+        .stars span {
+            color: var(--gold);
+            font-size: 1rem;
+        }
+
+        .testi-card blockquote {
+            font-style: italic;
+            color: var(--text-muted);
+            line-height: 1.8;
+            font-size: 0.93rem;
+            margin-bottom: 1.6rem;
+        }
+
+        .testi-person {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: var(--grad-gold);
+            color: #0a0600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .testi-person b {
+            display: block;
+            font-size: 0.88rem;
+            color: var(--white);
+        }
+
+        .testi-person small {
+            font-size: 0.72rem;
+            color: var(--text-dim);
+        }
+
+        /* ============ TEAM ============ */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+
+        .team-card {
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            text-align: center;
+            transition: var(--transition);
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .team-card:hover {
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+            transform: translateY(-8px);
+        }
+
+        .team-photo {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .team-photo::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: var(--grad-gold);
+        }
+
+        .team-photo span {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--grad-gold-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .team-info {
+            padding: 1.2rem 1rem;
+        }
+
+        .team-info b {
+            display: block;
+            font-size: 0.92rem;
+            color: var(--white);
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .team-info small {
+            font-size: 0.68rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* ============ CONTACT ============ */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 4rem;
+        }
+
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-row {
+            display: flex;
+            gap: 1.1rem;
+            align-items: flex-start;
+            padding: 1.3rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius);
+            transition: var(--transition);
+        }
+
+        .contact-row:hover {
+            background: rgba(212, 175, 55, 0.05);
+            border-color: var(--gold);
+        }
+
+        .contact-row .ic {
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-sm);
+            background: var(--grad-gold);
+            color: #0a0600;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-row b {
+            display: block;
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--gold);
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-row p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .map-wrap {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid var(--gold-border);
+            box-shadow: var(--shadow-card);
+        }
+
+        .map-wrap iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 380px;
+            border: 0;
+            filter: grayscale(0.8) invert(0.85) hue-rotate(180deg);
+        }
+
+        /* ============ BOOKING FORM ============ */
+        .book-section {
+            background: var(--black-2);
+        }
+
+        .book-container {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 5rem;
+            align-items: start;
+        }
+
+        .book-features {
+            margin-top: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .book-feat {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .book-feat .bf-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: var(--radius-sm);
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--gold-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            flex-shrink: 0;
+            font-size: 0.85rem;
+        }
+
+        .book-form-wrap {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius-xl);
+            padding: 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .book-form-wrap::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--grad-gold);
+        }
+
+        .booking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+        }
+
+        .booking .full {
+            grid-column: 1/-1;
+        }
+
+        .field label {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--text-dim);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.88rem;
+            transition: var(--transition);
+        }
+
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.06);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+        }
+
+        .field input::placeholder,
+        .field textarea::placeholder {
+            color: var(--text-dim);
+        }
+
+        .field select option {
+            background: #1a1200;
+            color: var(--text);
+        }
+
+        .thankyou {
+            display: none;
+            background: rgba(212, 175, 55, 0.08);
+            border: 1px solid var(--gold-border);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            color: var(--gold-bright);
+            margin-top: 1.5rem;
+            text-align: center;
+            font-family: var(--font-display);
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        .thankyou.show {
+            display: block;
+            animation: fadeIn 0.6s ease;
+        }
+
+        /* ============ FOOTER ============ */
+        footer {
+            background: var(--black);
+            border-top: 1px solid var(--gold-border);
+            padding: 4.5rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .foot-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .foot-brand b {
+            font-family: var(--font-display);
+            font-size: 1.25rem;
+            font-weight: 700;
+            background: var(--grad-gold-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .foot-desc {
+            font-size: 0.85rem;
+            color: var(--text-dim);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-row {
+            display: flex;
+            gap: 0.7rem;
+        }
+
+        .social-row a {
+            width: 36px;
+            height: 36px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--gold-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dim);
+            transition: var(--transition);
+        }
+
+        .social-row a:hover {
+            background: var(--gold);
+            color: #0a0600;
+            border-color: var(--gold);
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-body);
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            margin-bottom: 1.3rem;
+        }
+
+        .footer-col ul {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
+        .footer-col ul a,
+        .footer-col ul li {
+            font-size: 0.84rem;
+            color: var(--text-dim);
+            transition: color 0.25s;
+        }
+
+        .footer-col ul a:hover {
+            color: var(--gold-bright);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            font-size: 0.75rem;
+            color: var(--text-dim);
+        }
+
+        /* ============ WHATSAPP FLOAT ============ */
+        .wa-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 900;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25D366;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            animation: waPulse 2.5s infinite;
+            transition: transform 0.3s;
+        }
+
+        .wa-float:hover {
+            transform: scale(1.12);
+        }
+
+        @keyframes waPulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+            }
+
+            70% {
+                box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* ============ RESPONSIVE ============ */
+        @media(max-width: 1024px) {
+            .hero-stats-row {
+                gap: 2rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .testi-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .book-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .gallery-grid {
+                columns: 3 160px;
+            }
+        }
+
+        @media(max-width: 760px) {
+            nav.links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: rgba(5, 5, 5, 0.98);
+                flex-direction: column;
+                padding: 2.5rem 1.5rem;
+                gap: 1.5rem;
+                border-bottom: 1px solid var(--gold-border);
+                transform: translateY(-130%);
+                transition: transform 0.35s ease;
+                backdrop-filter: blur(24px);
+                align-items: center;
+            }
+
+            nav.links a {
+                font-size: 1.1rem;
+            }
+
+            nav.links.open {
+                transform: translateY(0);
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-actions .btn {
+                display: none;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .menu-panel.active {
+                grid-template-columns: 1fr;
+            }
+
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .testi-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .booking {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                columns: 2 140px;
+            }
+
+            .menu-tabs {
+                border-radius: var(--radius);
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                gap: 2rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--gold);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ============ HEADER / NAV ============ -->
+    <header id="siteHeader">
+        <div class="container nav-wrap">
+            <a href="#home" class="brand">
+                <svg class="brand-logo" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="goldGrad" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#F5D060" />
+                            <stop offset="0.5" stop-color="#D4AF37" />
+                            <stop offset="1" stop-color="#A8860A" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="30" cy="30" r="28" stroke="url(#goldGrad)" stroke-width="1.5" />
+                    <circle cx="30" cy="30" r="21" stroke="#D4AF37" stroke-width="0.8" opacity="0.5" />
+                    <g fill="#D4AF37">
+                        <circle cx="30" cy="3.5" r="1.8" />
+                        <circle cx="30" cy="56.5" r="1.8" />
+                        <circle cx="3.5" cy="30" r="1.8" />
+                        <circle cx="56.5" cy="30" r="1.8" />
+                        <circle cx="9.5" cy="9.5" r="1.4" opacity="0.7" />
+                        <circle cx="50.5" cy="9.5" r="1.4" opacity="0.7" />
+                        <circle cx="9.5" cy="50.5" r="1.4" opacity="0.7" />
+                        <circle cx="50.5" cy="50.5" r="1.4" opacity="0.7" />
+                    </g>
+                    <text x="30" y="40" text-anchor="middle" font-family="Playfair Display, serif" font-size="28"
+                        font-weight="700" fill="url(#goldGrad)">T</text>
+                </svg>
+                <span class="brand-text"><b>Thalapathi</b><small>Catering &amp; Events</small></span>
+            </a>
+            <nav class="links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#team">Team</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#book" class="btn btn-gold">Book Now</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+            <div class="grid-lines"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    Weddings &middot; Corporate &middot; Celebrations
+                </div>
+                <h1>
+                    Premium Catering <span class="line-gold">Services</span>
+                </h1>
+                <p class="hero-tagline">Serving Happiness in Every Celebration</p>
+                <p class="lead">From royal wedding feasts to polished corporate luncheons, Thalapathi Catering brings
+                    culinary artistry, disciplined service and unforgettable flavour to every table across Chennai.</p>
+                <div class="hero-ctas">
+                    <a href="#book" class="btn btn-gold">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                        Book Your Event
+                    </a>
+                    <a href="#menu" class="btn btn-outline">Explore Menu</a>
+                    <a href="#contact" class="btn btn-ghost">Get Free Quote</a>
+                </div>
+            </div>
+
+            <div class="hero-stats-row">
+                <div class="stat-item">
+                    <div class="num">2,400+</div>
+                    <div class="label">Events Catered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">18</div>
+                    <div class="label">Years Legacy</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">60+</div>
+                    <div class="label">Signature Dishes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">100%</div>
+                    <div class="label">Satisfaction</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ============ LUXURY DIVIDER ============ -->
+    <div class="luxury-divider" aria-hidden="true">
+        <span class="dot-sm"></span><span class="dot-sm"></span>
+        <span class="diamond"></span>
+        <span class="dot-sm"></span><span class="dot-sm"></span>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section-dark">
+        <div class="container about-grid">
+            <div class="reveal about-visual-wrap">
+                <div class="about-img-frame">
+                    <div class="inner-border"></div>
+                    <div class="glow"></div>
+                    <div class="emblem-wrap">
+                        <svg viewBox="0 0 200 200" fill="none" width="160" height="160">
+                            <circle cx="100" cy="100" r="92" stroke="#D4AF37" stroke-width="1" />
+                            <circle cx="100" cy="100" r="76" stroke="#D4AF37" stroke-width="0.8" opacity="0.5" />
+                            <path d="M100 30 C138 65 138 135 100 170 C62 135 62 65 100 30Z" stroke="#D4AF37"
+                                stroke-width="1.5" fill="none" />
+                            <circle cx="100" cy="100" r="6" fill="#D4AF37" />
+                            <g fill="#D4AF37" opacity="0.8">
+                                <circle cx="100" cy="20" r="2.5" />
+                                <circle cx="100" cy="180" r="2.5" />
+                                <circle cx="20" cy="100" r="2.5" />
+                                <circle cx="180" cy="100" r="2.5" />
+                                <circle cx="36" cy="36" r="1.8" opacity="0.5" />
+                                <circle cx="164" cy="36" r="1.8" opacity="0.5" />
+                                <circle cx="36" cy="164" r="1.8" opacity="0.5" />
+                                <circle cx="164" cy="164" r="1.8" opacity="0.5" />
+                            </g>
+                            <text x="100" y="116" text-anchor="middle" font-family="Playfair Display, serif"
+                                font-size="40" font-weight="700" fill="#D4AF37">T</text>
+                        </svg>
+                        <div
+                            style="margin-top:1rem;font-family:var(--font-display);font-style:italic;font-size:1rem;color:var(--gold);letter-spacing:0.05em;">
+                            Est. 2006</div>
+                    </div>
+                </div>
+                <div class="about-badge">
+                    <div class="b-num">18+</div>
+                    <div class="b-label">Years of<br>Excellence</div>
+                </div>
+            </div>
+            <div class="reveal about-content">
+                <div class="eyebrow">Our Story</div>
+                <h2 class="section-title">Two decades of <em>royal hospitality</em>, one table at a time</h2>
+                <p class="about-body">Thalapathi Catering delivers exceptional culinary experiences with professional
+                    service and unforgettable flavours for every event. What began as a family kitchen serving
+                    neighbourhood weddings has grown into one of the region's most trusted names in premium event
+                    catering &mdash; without ever losing the personal care that started it all.</p>
+                <div class="mission-quote">
+                    <p>Our mission is simple: to turn every guest list into a guest experience, and every menu into a
+                        memory worth cherishing forever.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="check">&#x2713;</div><span>Freshly prepared on-site</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="check">&#x2713;</div><span>FSSAI certified kitchen</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="check">&#x2713;</div><span>Trained professional staff</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="check">&#x2713;</div><span>Customised menus</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="check">&#x2713;</div><span>Live food counters</span>
+                    </div>
+                    <div class="feature-item">
+                        <div class="check">&#x2713;</div><span>24/7 client support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ LUXURY DIVIDER ============ -->
+    <div class="luxury-divider" aria-hidden="true">
+        <span class="dot-sm"></span><span class="diamond"></span><span class="dot-sm"></span>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services">
+        <div class="container">
+            <div class="reveal">
+                <div class="eyebrow">What We Offer</div>
+                <h2 class="section-title">Catering crafted for <em>every occasion</em></h2>
+                <p class="section-sub">Whether it's an intimate housewarming or a thousand-guest wedding, our teams
+                    tailor every detail &mdash; menu, presentation and pace of service &mdash; to the spirit of your
+                    event.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <path
+                                d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                        </svg></div>
+                    <h3>Wedding Catering</h3>
+                    <p>Grand multi-course wedding feasts styled around your families' traditions.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <rect x="3" y="8" width="18" height="12" rx="1.5" />
+                            <path d="M8 8V6a2 2 0 012-2h4a2 2 0 012 2v2" />
+                        </svg></div>
+                    <h3>Corporate Catering</h3>
+                    <p>Polished plated meals and buffets for offsites, launches and board meetings.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <path d="M20 12V22H4V12" />
+                            <path d="M22 7H2v5h20V7z" />
+                            <path d="M12 22V7" />
+                            <path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z" />
+                            <path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z" />
+                        </svg></div>
+                    <h3>Birthday Parties</h3>
+                    <p>Fun, flavourful spreads and live counters that keep every age group happy.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="9" r="4" />
+                            <path d="M8 22l4-9 4 9" />
+                        </svg></div>
+                    <h3>Engagement Functions</h3>
+                    <p>Elegant menus that match the romance and refinement of the occasion.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <path
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg></div>
+                    <h3>Outdoor Events</h3>
+                    <p>Full mobile kitchen setups for lawns, resorts and destination celebrations.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <path d="M4 21V10l8-6 8 6v11" />
+                            <path d="M9 21v-6h6v6" />
+                        </svg></div>
+                    <h3>Housewarming</h3>
+                    <p>Warm, traditional menus to bless every new beginning with love and flavour.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <path d="M12 2v6M9 5l3-2 3 2" />
+                            <path d="M5 21c0-4 3-7 7-7s7 3 7 7" />
+                        </svg></div>
+                    <h3>Festival Catering</h3>
+                    <p>Community-scale festive spreads rooted in seasonal, ritual favourites.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="s-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="M12 8v4l3 3" />
+                        </svg></div>
+                    <h3>Custom Event Catering</h3>
+                    <p>Bespoke menus and service styles designed entirely around your brief.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section id="menu" class="section-dark">
+        <div class="container">
+            <div class="reveal">
+                <div class="eyebrow">Our Menu</div>
+                <h2 class="section-title">A table set with <em>every tradition</em></h2>
+                <p class="section-sub">Explore signature selections across cuisines &mdash; every dish prepared fresh,
+                    on-site, by our senior chefs.</p>
+            </div>
+            <div class="menu-tabs" role="tablist">
+                <button class="menu-tab active" data-tab="south">South Indian</button>
+                <button class="menu-tab" data-tab="north">North Indian</button>
+                <button class="menu-tab" data-tab="chinese">Chinese</button>
+                <button class="menu-tab" data-tab="desserts">Desserts</button>
+                <button class="menu-tab" data-tab="beverages">Beverages</button>
+                <button class="menu-tab" data-tab="live">Live Counters</button>
+            </div>
+            <div class="menu-panel active" id="south">
+                <div class="menu-item">
+                    <div>
+                        <h4>Ghee Podi Idli</h4>
+                        <p>Steamed rice cakes tossed in ghee and gunpowder</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Sambar Vada</h4>
+                        <p>Crisp lentil doughnuts soaked in tangy sambar</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Chettinad Chicken Curry</h4>
+                        <p>Fiery Chettinad spice blend, slow-cooked</p>
+                    </div><span class="menu-tag tag-nonveg">Non-Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Full Meals on Banana Leaf</h4>
+                        <p>Traditional multi-course thali service</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Mysore Masala Dosa</h4>
+                        <p>Crisp dosa with fiery red chutney</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Meen Kuzhambu</h4>
+                        <p>Tamarind fish curry, coastal-style</p>
+                    </div><span class="menu-tag tag-nonveg">Non-Veg</span>
+                </div>
+            </div>
+            <div class="menu-panel" id="north">
+                <div class="menu-item">
+                    <div>
+                        <h4>Paneer Butter Masala</h4>
+                        <p>Cottage cheese in velvety tomato gravy</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Dal Makhani</h4>
+                        <p>Slow-simmered black lentils, finished with cream</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Butter Chicken</h4>
+                        <p>Tandoor-roasted chicken in rich makhani sauce</p>
+                    </div><span class="menu-tag tag-nonveg">Non-Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Rogan Josh</h4>
+                        <p>Kashmiri-style aromatic mutton curry</p>
+                    </div><span class="menu-tag tag-nonveg">Non-Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Tandoori Roti &amp; Naan Live</h4>
+                        <p>Fresh off the tandoor, made to order</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Kashmiri Pulao</h4>
+                        <p>Saffron rice with dried fruits and nuts</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+            </div>
+            <div class="menu-panel" id="chinese">
+                <div class="menu-item">
+                    <div>
+                        <h4>Veg Manchurian</h4>
+                        <p>Crisp vegetable dumplings in tangy sauce</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Chilli Garlic Noodles</h4>
+                        <p>Wok-tossed noodles with fresh garlic and chilli</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Dragon Chicken</h4>
+                        <p>Crunchy, spicy Indo-Chinese chicken toss</p>
+                    </div><span class="menu-tag tag-nonveg">Non-Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Schezwan Fried Rice</h4>
+                        <p>Fiery Schezwan sauce with wok-hei aroma</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Honey Chilli Potato</h4>
+                        <p>Crispy potato tossed in sweet chilli glaze</p>
+                    </div><span class="menu-tag tag-veg">Veg</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Chicken Manchow Soup</h4>
+                        <p>Thick, peppery soup with crispy noodles</p>
+                    </div><span class="menu-tag tag-nonveg">Non-Veg</span>
+                </div>
+            </div>
+            <div class="menu-panel" id="desserts">
+                <div class="menu-item">
+                    <div>
+                        <h4>Gulab Jamun</h4>
+                        <p>Soft milk dumplings in saffron sugar syrup</p>
+                    </div><span class="menu-tag tag-sweet">Sweet</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Mysore Pak</h4>
+                        <p>Ghee-rich gram flour fudge</p>
+                    </div><span class="menu-tag tag-sweet">Sweet</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Rasmalai</h4>
+                        <p>Cottage cheese discs in cardamom milk</p>
+                    </div><span class="menu-tag tag-sweet">Sweet</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Payasam</h4>
+                        <p>Traditional South Indian milk-rice pudding</p>
+                    </div><span class="menu-tag tag-sweet">Sweet</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Live Kulfi Counter</h4>
+                        <p>Hand-churned kulfi in seasonal flavours</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Chocolate Fountain</h4>
+                        <p>Fresh fruit and churros dipped table-side</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+            </div>
+            <div class="menu-panel" id="beverages">
+                <div class="menu-item">
+                    <div>
+                        <h4>Filter Coffee</h4>
+                        <p>Classic South Indian decoction coffee</p>
+                    </div><span class="menu-tag tag-hot">Hot</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Masala Chaas</h4>
+                        <p>Spiced buttermilk, served chilled</p>
+                    </div><span class="menu-tag tag-cold">Cold</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Fresh Fruit Mocktails</h4>
+                        <p>Seasonal fruit blends, live-mixed</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Jigarthanda</h4>
+                        <p>Madurai-style layered milk dessert drink</p>
+                    </div><span class="menu-tag tag-cold">Cold</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Badam Milk</h4>
+                        <p>Almond-infused warm milk, lightly spiced</p>
+                    </div><span class="menu-tag tag-hot">Hot</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Sugarcane Juice Counter</h4>
+                        <p>Pressed fresh with ginger and lime</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+            </div>
+            <div class="menu-panel" id="live">
+                <div class="menu-item">
+                    <div>
+                        <h4>Dosa Live Counter</h4>
+                        <p>Chefs prepare dosas fresh, to order</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Chaat Counter</h4>
+                        <p>Pani puri, bhel and sev puri assembled live</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Pasta Bar</h4>
+                        <p>Choose your sauce, watch it tossed fresh</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Tandoor Grill Station</h4>
+                        <p>Skewered kebabs grilled right before you</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Ice Cream Rolls</h4>
+                        <p>Thai-style rolled ice cream, made to order</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+                <div class="menu-item">
+                    <div>
+                        <h4>Biryani Handi Station</h4>
+                        <p>Dum-cooked biryani opened table-side</p>
+                    </div><span class="menu-tag tag-live">Live</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section id="gallery">
+        <div class="container">
+            <div class="reveal">
+                <div class="eyebrow">Gallery</div>
+                <h2 class="section-title">Moments we've had the honour to <em>serve</em></h2>
+                <p class="section-sub">A glimpse into our food styling, buffet arrangements and event decor from recent
+                    celebrations.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="ph" style="height:280px;background:linear-gradient(135deg,#1a1200,#3d2a00,#1a1200);">
+                        <span>Food Photography</span>Royal Thali Spread
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:200px;background:linear-gradient(135deg,#2a1e00,#4a3600,#2a1e00);">
+                        <span>Wedding Setup</span>Mandap Buffet Table
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:240px;background:linear-gradient(135deg,#0a0800,#1f1600,#0a0800);">
+                        <span>Buffet Arrangement</span>Live Dosa Station
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:190px;background:linear-gradient(135deg,#161200,#2e2600,#161200);">
+                        <span>Corporate Event</span>Boardroom Luncheon
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:260px;background:linear-gradient(135deg,#3a2a00,#5a4200,#3a2a00);">
+                        <span>Food Photography</span>Dessert Display
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:210px;background:linear-gradient(135deg,#1a1200,#332200,#1a1200);">
+                        <span>Wedding Setup</span>Grand Reception Buffet
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:230px;background:linear-gradient(135deg,#241800,#3d2a00,#241800);">
+                        <span>Buffet Arrangement</span>Chaat Counter Live
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="ph" style="height:200px;background:linear-gradient(135deg,#0f0c00,#1e1800,#0f0c00);">
+                        <span>Corporate Event</span>Product Launch Catering
+                        <div class="gallery-overlay"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section id="testimonials" class="section-dark">
+        <div class="container">
+            <div class="reveal">
+                <div class="eyebrow">Testimonials</div>
+                <h2 class="section-title">Loved by <em>hosts and guests</em> alike</h2>
+                <p class="section-sub">Real feedback from the families and companies who trusted us with their most
+                    important days.</p>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card reveal">
+                    <div class="stars">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <blockquote>"Thalapathi Catering turned our wedding reception into something guests are still
+                        talking about. The banana leaf meal service was absolutely flawless."</blockquote>
+                    <div class="testi-person">
+                        <div class="avatar">R</div>
+                        <div><b>Revathi &amp; Karthik</b><small>Wedding, Chennai</small></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="stars">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <blockquote>"We've used them for three corporate offsites now &mdash; always on time, always
+                        immaculate presentation, never a single complaint from the team."</blockquote>
+                    <div class="testi-person">
+                        <div class="avatar">S</div>
+                        <div><b>Sanjay Menon</b><small>HR Head, Corporate Client</small></div>
+                    </div>
+                </div>
+                <div class="testi-card reveal">
+                    <div class="stars">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <blockquote>"The live chaat counter was the highlight of my daughter's birthday party. Professional
+                        staff, incredible flavour, zero stress for us."</blockquote>
+                    <div class="testi-person">
+                        <div class="avatar">M</div>
+                        <div><b>Meera Iyer</b><small>Birthday Celebration</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ LUXURY DIVIDER ============ -->
+    <div class="luxury-divider" aria-hidden="true">
+        <span class="dot-sm"></span><span class="diamond"></span><span class="dot-sm"></span>
+    </div>
+
+    <!-- ============ TEAM ============ -->
+    <section id="team">
+        <div class="container">
+            <div class="reveal">
+                <div class="eyebrow">Our Team</div>
+                <h2 class="section-title">Professionals who <em>make it happen</em></h2>
+                <p class="section-sub">A trusted network of catering and hospitality professionals who bring every event
+                    to life with passion and precision.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#1a1200,#2e2000);"><span>AB</span>
+                    </div>
+                    <div class="team-info"><b>Ayan Biswas</b><small>Executive Chef</small></div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#0f0c00,#201a00);"><span>UV</span>
+                    </div>
+                    <div class="team-info"><b>Uday Venkatesh</b><small>Operations Head</small></div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#1a1200,#2e2000);"><span>BN</span>
+                    </div>
+                    <div class="team-info"><b>Babu Nagarajan</b><small>Banquet Manager</small></div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#0f0c00,#201a00);"><span>AD</span>
+                    </div>
+                    <div class="team-info"><b>Aniket Due</b><small>Event Coordinator</small></div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#1a1200,#2e2000);"><span>LK</span>
+                    </div>
+                    <div class="team-info"><b>Lenin Kumar</b><small>Sous Chef</small></div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#0f0c00,#201a00);"><span>PR</span>
+                    </div>
+                    <div class="team-info"><b>Piyush Rawat</b><small>Client Relations</small></div>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-photo" style="background:linear-gradient(135deg,#1a1200,#2e2000);"><span>KH</span>
+                    </div>
+                    <div class="team-info"><b>Kishan Hindocha</b><small>Logistics Lead</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section-dark">
+        <div class="container contact-grid">
+            <div class="reveal">
+                <div class="eyebrow">Get In Touch</div>
+                <h2 class="section-title">Let's plan your <em>next celebration</em></h2>
+                <p class="section-sub">Reach out for menu consultations, site visits or same-week quotes.</p>
+                <div class="contact-list">
+                    <div class="contact-row">
+                        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="14" rx="2" />
+                                <path d="M3 7l9 6 9-6" />
+                            </svg></div>
+                        <div><b>Email</b>
+                            <p>kbharadhan84@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 012 1.18 2 2 0 014 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z" />
+                            </svg></div>
+                        <div><b>Phone</b>
+                            <p>+91 90950 81438</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg></div>
+                        <div><b>Instagram</b>
+                            <p>@bharadhan_og_192121</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" />
+                                <circle cx="12" cy="10" r="2.5" />
+                            </svg></div>
+                        <div><b>Address</b>
+                            <p>No. 24, Anna Salai, Chennai, Tamil Nadu 600002</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal map-wrap">
+                <iframe src="https://www.google.com/maps?q=Anna+Salai,Chennai,Tamil+Nadu&output=embed" loading="lazy"
+                    title="Thalapathi Catering location map"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ BOOKING FORM ============ -->
+    <section id="book">
+        <div class="container book-container">
+            <div class="reveal book-left">
+                <div class="eyebrow">Book Catering</div>
+                <h2 class="section-title">Reserve your date with <em>Thalapathi</em></h2>
+                <p class="section-sub" style="margin-bottom:0;">Fill in your event details and our team will call you
+                    within 24 hours with a customised quote.</p>
+                <div class="book-features">
+                    <div class="book-feat">
+                        <div class="bf-icon">&#128222;</div><span>Response within 24 hours guaranteed</span>
+                    </div>
+                    <div class="book-feat">
+                        <div class="bf-icon">&#127859;</div><span>Free menu consultation included</span>
+                    </div>
+                    <div class="book-feat">
+                        <div class="bf-icon">&#128203;</div><span>Detailed itemised quote provided</span>
+                    </div>
+                    <div class="book-feat">
+                        <div class="bf-icon">&#9989;</div><span>No commitment required initially</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reveal">
+                <div class="book-form-wrap">
+                    <form class="booking" id="bookingForm">
+                        <div class="field"><label for="name">Full Name</label><input id="name" required
+                                placeholder="Your full name"></div>
+                        <div class="field"><label for="phone">Phone Number</label><input id="phone" type="tel" required
+                                placeholder="+91 00000 00000"></div>
+                        <div class="field"><label for="email">Email Address</label><input id="email" type="email"
+                                required placeholder="you@email.com"></div>
+                        <div class="field">
+                            <label for="eventType">Event Type</label>
+                            <select id="eventType" required>
+                                <option value="">Select event type</option>
+                                <option>Wedding Catering</option>
+                                <option>Corporate Catering</option>
+                                <option>Birthday Party</option>
+                                <option>Engagement Function</option>
+                                <option>Outdoor Event</option>
+                                <option>Housewarming Function</option>
+                                <option>Festival Catering</option>
+                                <option>Customized Event</option>
+                            </select>
+                        </div>
+                        <div class="field"><label for="eventDate">Event Date</label><input id="eventDate" type="date"
+                                required></div>
+                        <div class="field"><label for="guests">Number of Guests</label><input id="guests" type="number"
+                                min="1" required placeholder="e.g. 250"></div>
+                        <div class="field full"><label for="message">Special Requests</label><textarea id="message"
+                                rows="4"
+                                placeholder="Tell us about your event, dietary preferences, or any special requirements"></textarea>
+                        </div>
+                        <div class="full" style="margin-top:0.4rem;">
+                            <button type="submit" class="btn btn-gold"
+                                style="width:100%;justify-content:center;padding:1rem 2rem;font-size:0.9rem;">
+                                Submit Booking Request
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="thankyou" id="thankYou">&#10024; Thank you for choosing Thalapathi Catering.<br>We will
+                        contact you within 24 hours.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="foot-brand">
+                        <svg width="36" height="36" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="28" stroke="#D4AF37" stroke-width="1.2" />
+                            <text x="30" y="40" text-anchor="middle" font-family="Playfair Display, serif"
+                                font-size="28" font-weight="700" fill="#D4AF37">T</text>
+                        </svg>
+                        <b>Thalapathi Catering</b>
+                    </div>
+                    <p class="foot-desc">Serving Happiness in Every Celebration. Premium catering for weddings,
+                        corporate events and every occasion in between.</p>
+                    <div class="social-row">
+                        <a href="https://instagram.com/bharadhan_og_192121" target="_blank" rel="noopener"
+                            aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <path d="M14 9h3V6h-3a4 4 0 00-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2a1 1 0 011-1z" />
+                            </svg></a>
+                        <a href="https://wa.me/919876543210" aria-label="WhatsApp"><svg width="16" height="16"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M21 11.5a8.5 8.5 0 01-12.3 7.6L3 21l2-5.5A8.5 8.5 0 1121 11.5z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#book">Book Catering</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>kbharadhan84@gmail.com</li>
+                        <li>+91 98765 43210</li>
+                        <li>No. 24, Anna Salai<br>Chennai, TN 600002</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Thalapathi Catering. All rights reserved.</span>
+                <span>Crafted with passion for unforgettable celebrations.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ WHATSAPP FLOAT ============ -->
+    <a class="wa-float" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff">
+            <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.44 5.13L2 22l5.1-1.55a9.87 9.87 0 004.94 1.33h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.1h-.01a8.2 8.2 0 01-4.19-1.15l-.3-.18-3.03.92.93-2.95-.2-.31a8.16 8.16 0 01-1.26-4.34c0-4.52 3.68-8.2 8.2-8.2 4.52 0 8.19 3.68 8.19 8.2 0 4.52-3.67 8.01-8.13 8.01zm4.5-6.13c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.78.97-.15.17-.29.19-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.36-.77-1.86-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08 0 1.22.89 2.4 1.02 2.57.12.17 1.75 2.67 4.24 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28z" />
+        </svg>
+    </a>
+
+    <script>
+        // ============ MOBILE NAV ============
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+        navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+        // ============ HEADER ON SCROLL ============
+        const siteHeader = document.getElementById('siteHeader');
+        window.addEventListener('scroll', () => {
+            siteHeader.classList.toggle('scrolled', window.scrollY > 40);
+        });
+
+        // ============ MENU TABS ============
+        document.querySelectorAll('.menu-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+                tab.classList.add('active');
+                document.getElementById(tab.dataset.tab).classList.add('active');
+            });
+        });
+
+        // ============ SCROLL REVEAL ============
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        // ============ BOOKING FORM ============
+        const bookingForm = document.getElementById('bookingForm');
+        const thankYou = document.getElementById('thankYou');
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            thankYou.classList.add('show');
+            bookingForm.reset();
+            thankYou.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+    </script>
+</body>
+
+</html>
